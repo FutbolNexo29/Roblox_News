@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b18">
+<title>ROBLOX NEWS — Todo Roblox en vivo</title>
+<style>
+:root{--bg:#0b0b0d;--panel:#171719;--panel2:#222225;--text:#ffffff;--muted:#b8b8bd;--red:#ef233c;--cyan:#ff6978;--line:#333338}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#3a1018 0,transparent 34%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:#0b0b0dee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:1000;letter-spacing:-1px;font-size:22px}.brand span{color:var(--red)}nav{display:flex;gap:22px;color:var(--muted);font-size:14px}nav a:hover{color:white}
+.hero{padding:58px 34px 48px;margin-top:28px;display:grid;grid-template-columns:1fr;gap:18px;align-items:center;background:#f5f5f5;color:#111;border:1px solid #dedede;border-radius:22px;overflow:hidden;position:relative}.eyebrow{color:#d71932;font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(48px,8vw,88px);line-height:.92;letter-spacing:-5px;margin:13px 0 12px;color:#080808;font-weight:1000}.hero h1 span{color:#080808}.hero p{color:#666;font-size:13px;line-height:1.65;max-width:720px;margin:0}.hero-card{display:none}.hero-card .big{font-size:52px}.hero-card h3{margin:8px 0}.hero-card p{font-size:13px;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:#ef233c;color:white;font-weight:900;padding:13px 18px;border-radius:12px;margin-top:12px}.btn.secondary{background:#252d4c;border:1px solid #3b466e}.section{padding:28px 0 46px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:18px}.section h2{font-size:30px;letter-spacing:-1px;margin:5px 0}.sub{color:var(--muted);font-size:13px}
+.newsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.news{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:21px;min-height:190px}.tag{display:inline-block;background:#3a171d;color:#ff9aa5;border-radius:30px;padding:6px 10px;font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.7px}.news h3{font-size:19px;margin:14px 0 8px}.news p{color:var(--muted);font-size:14px;line-height:1.5}.news a{color:var(--cyan);font-size:13px;font-weight:800}
+.ranking{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}.rankrow{display:grid;grid-template-columns:52px 1fr 120px 100px;align-items:center;gap:12px;padding:13px 18px;border-bottom:1px solid var(--line)}.rankrow:last-child{border:0}.rankrow:hover{background:var(--panel2)}.pos{font-weight:1000;color:var(--muted);font-size:18px}.rankrow:nth-child(2) .pos,.rankrow:nth-child(3) .pos,.rankrow:nth-child(4) .pos{color:#ffd36a}.game{font-weight:850}.players{font-size:13px;color:var(--cyan);font-weight:800;text-align:right}.ranklabel{font-size:11px;color:var(--muted);text-align:right}
+.notice{background:#19191c;border:1px solid #414146;padding:17px 19px;border-radius:14px;color:var(--muted);font-size:13px;line-height:1.6;margin-top:17px}.notice strong{color:white}
+footer{border-top:1px solid var(--line);padding:30px 0 42px;color:var(--muted);font-size:12px;line-height:1.7}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:42px}.newsgrid{grid-template-columns:1fr}.rankrow{grid-template-columns:34px 1fr 85px;gap:8px;padding:13px 12px}.ranklabel{display:none}nav{gap:12px;font-size:12px}.brand{font-size:18px}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span>ROBLOX</span> NEWS <span style="color:#ef233c">●</span></a>
+<nav><a href="#noticias">Noticias</a><a href="#ranking">Top 20</a><a href="#fuentes">Fuentes</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="eyebrow">EL PORTAL DE ACTUALIDAD DE ROBLOX</div>
+<h1>ROBLOX NEWS <span style="color:#e51d36;font-size:.9em;letter-spacing:0">●</span></h1>
+<p>Todo Roblox en vivo: noticias, novedades, actualizaciones, eventos, tendencias y los juegos más populares del momento.</p>
+<div><a class="btn" href="#noticias">Leer noticias</a> <a class="btn secondary" href="#ranking">Ver Top 20</a></div>
+</div>
+<div class="hero-card"></div>
+</section>
+
+<section class="section" id="noticias">
+<div class="section-head"><div><div class="eyebrow">Última hora</div><h2>📰 Noticias Roblox</h2></div><div class="sub">Actualidad y anuncios de la comunidad</div></div>
+<div class="newsgrid">
+<article class="news"><span class="tag">18 dic 2026 · Oficial</span><h3>Roblox suma nuevas herramientas de IA</h3><p>Roblox anunció la incorporación de Customuse y Flowstate para ampliar las herramientas de creación 3D y evaluación de contenido.</p><a href="https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate" target="_blank" rel="noopener">Leer noticia oficial ↗</a></article>
+<article class="news"><span class="tag">15 dic 2026 · Resumen anual</span><h3>El Roblox Replay 2026 ya llegó</h3><p>El resumen oficial destacó a Brookhaven RP como el juego con más horas jugadas durante 2026. También resaltó el crecimiento de juegos de acción y rol.</p><a href="https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next" target="_blank" rel="noopener">Leer Roblox Replay ↗</a></article>
+<article class="news"><span class="tag">30 dic 2026 · DevForum</span><h3>Novedades para creadores en Roblox Studio</h3><p>El foro oficial publicó novedades sobre herramientas de Studio, APIs y mejoras para desarrolladores durante esta semana.</p><a href="https://devforum.roblox.com/c/updates/announcements/36" target="_blank" rel="noopener">Ver anuncios oficiales ↗</a></article>
+</div>
+</section>
+
+<section class="section" id="ranking">
+<div class="section-head"><div><div class="eyebrow">Los más jugados</div><h2>🏆 Top 20 juegos del momento</h2></div><a class="btn" href="https://www.roblox.com/charts" target="_blank" rel="noopener">Actualizar en Roblox ↗</a></div>
+<div class="ranking" id="ranklist"></div>
+<div class="notice"><strong>Importante:</strong> este Top 20 muestra una captura de la lista “Top Playing Now” de Roblox consultada el 30/12/2026. Los jugadores conectados cambian constantemente. Esta página no está conectada a una API en vivo, así que no actualiza automáticamente las posiciones ni las cifras; toca <strong>“Actualizar en Roblox”</strong> para consultar el ranking oficial más reciente.</div>
+</section>
+<section class="section" id="fuentes"><div class="eyebrow">Información verificada</div><h2>🔎 Fuentes del portal</h2><p class="sub">Los datos y anuncios se consultan en Roblox y sus canales oficiales.</p>
+<p><a class="btn secondary" href="https://www.roblox.com/charts" target="_blank" rel="noopener">Roblox Charts ↗</a>
+<a class="btn secondary" href="https://about.roblox.com/newsroom" target="_blank" rel="noopener">Roblox Newsroom ↗</a>
+<a class="btn secondary" href="https://devforum.roblox.com/c/updates/announcements/36" target="_blank" rel="noopener">Developer Forum ↗</a></p></section>
+</main>
+<footer><div class="wrap">ROBLOX AL DÍA es un proyecto informativo hecho por fans y no está afiliado, patrocinado ni respaldado por Roblox Corporation. Los nombres y marcas pertenecen a sus respectivos propietarios.<br>© 2026 · Portal de noticias y tendencias Roblox.</div></footer>
+<script>
+const games=[
+["Blox Fruits","954.1K"],["Anime Pixel Legends","792.7K"],["Steal An Egg","638.5K"],["Murder Mystery 2","624.7K"],["Brookhaven RP","603.4K"],["Adopt Me!","486.1K"],["99 Nights in the Forest","276.2K"],["RIVALS","244K"],["Bee Swarm Simulator","234.7K"],["Fisch","223.4K"],["Chop a Tree and Grow an Egg","202.7K"],["Volleyball Legends","184.5K"],["Thrift Off!","142K"],["Hyper Realistic Ragdoll","140K"],["Dandy's World","135K"],["Steal a Brainrot","133.6K"],["Snipe For Animals","131K"],["Roburbia","121.6K"],["The Strongest Battlegrounds","110.9K"],["Steal an Anime Pack","105.3K"]
+];
+document.getElementById("ranklist").innerHTML=games.map((g,i)=>`<a class="rankrow" href="https://www.roblox.com/discover/?Keyword=${encodeURIComponent(g[0])}" target="_blank" rel="noopener"><div class="pos">#${i+1}</div><div class="game">${g[0]}</div><div class="players">${g[1]} online*</div><div class="ranklabel">Ver experiencia ↗</div></a>`).join("");
+</script>
+</body></html>
